@@ -1,1 +1,1 @@
-Welcome to the Drava wiki!
+[Resources]([Resources])
